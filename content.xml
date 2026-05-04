@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260504101206O9FHI9</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605041012065A1K11</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Our sustainable school</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777881457771</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moqwpsep-huy30f2px</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¨OUR SUSTAINABLE SCHOOL¨. Descripción de la SDA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¨OUR SUSTAINABLE SCHOOL¨. Descripción de la SDA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¨OUR SUSTAINABLE SCHOOL¨. Descripción de la SDA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¨OUR SUSTAINABLE SCHOOL¨. Descripción de la SDA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsep-huy30f2px</odePageId>
+      <odeBlockId>block-1777801958115-kgq191k7e</odeBlockId>
+      <blockName>Descripción de la situación de aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsep-huy30f2px</odePageId>
+          <odeBlockId>block-1777801958115-kgq191k7e</odeBlockId>
+          <odeIdeviceId>idevice-1777801958110-mphx8zz04</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Descripción</strong><br /></p>
+<p style="text-align: justify;">El alumnado de 4º de Educación Primaria investigará sobre la sostenibilidad en su entorno cercano y propondrá acciones para mejorar su centro educativo. A través del uso del inglés como lengua vehicular y contenidos de Ciencias de la Naturaleza, elaborará productos digitales (infografía y vídeo) para concienciar a la comunidad educativa.</p>
+<p style="text-align: justify;">La propuesta se contextualiza en un centro rural agrupado (CRA), adaptando las tareas a un grupo reducido de alumnado.</p>
+<p><strong>Etapa</strong><br />Educación Primaria</p>
+<p><strong>Curso</strong><br />4º</p>
+<p><strong>Área</strong><br />Lengua Extranjera: Inglés / Ciencias de la Naturaleza (Science)</p>
+<p><strong>Agrupamientos</strong></p>
+<p>-Trabajo individual<br />-Trabajo en parejas<br />-Grupos heterogéneos<br />-Gran grupo<br /> <br /><strong>Organización espacial</strong><br />Aula y entorno cercano</p>
+<p><strong>Temporalización</strong><br />6 sesiones</p>
+<p><strong>Productos</strong><br />-Infografía digital interactiva<br />-Vídeo <br /> <br /><strong>Herramientas</strong><br />-Canva<br />-Genially<br />-iMovie / Clipchamp</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777801958110-mphx8zz04","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Descripción</strong><br /></p>\n<p style=\"text-align: justify;\">El alumnado de 4º de Educación Primaria investigará sobre la sostenibilidad en su entorno cercano y propondrá acciones para mejorar su centro educativo. A través del uso del inglés como lengua vehicular y contenidos de Ciencias de la Naturaleza, elaborará productos digitales (infografía y vídeo) para concienciar a la comunidad educativa.</p>\n<p style=\"text-align: justify;\">La propuesta se contextualiza en un centro rural agrupado (CRA), adaptando las tareas a un grupo reducido de alumnado.</p>\n<p><strong>Etapa</strong><br />Educación Primaria</p>\n<p><strong>Curso</strong><br />4º</p>\n<p><strong>Área</strong><br />Lengua Extranjera: Inglés / Ciencias de la Naturaleza (Science)</p>\n<p><strong>Agrupamientos</strong></p>\n<p>-Trabajo individual<br />-Trabajo en parejas<br />-Grupos heterogéneos<br />-Gran grupo<br /> <br /><strong>Organización espacial</strong><br />Aula y entorno cercano</p>\n<p><strong>Temporalización</strong><br />6 sesiones</p>\n<p><strong>Productos</strong><br />-Infografía digital interactiva<br />-Vídeo <br /> <br /><strong>Herramientas</strong><br />-Canva<br />-Genially<br />-iMovie / Clipchamp</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgg-iluxfxyeq</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgg-iluxfxyeq</odePageId>
+      <odeBlockId>block-1777803571917-hhfapjz9o</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgg-iluxfxyeq</odePageId>
+          <odeBlockId>block-1777803571917-hhfapjz9o</odeBlockId>
+          <odeIdeviceId>idevice-1777803571915-2dqzauhcj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Justificación</strong></p>
+<p style="text-align: justify;">Esta situación de aprendizaje tiene como finalidad desarrollar la competencia digital del alumnado mediante la creación de contenidos digitales, a la vez que se fomenta la conciencia medioambiental.</p>
+<p style="text-align: justify;">El alumnado analizará su entorno cercano y propondrá mejoras reales, comunicándolas en lengua inglesa de forma sencilla, adaptada a su nivel.</p>
+<p style="text-align: justify;">Se promueve el conocimiento y cuidado del entorno rural, favoreciendo la implicación activa del alumnado en la mejora de su comunidad.</p>
+<p><strong>Relación con los ODS:</strong></p>
+<p>ODS 13: Acción por el clima<br />ODS 12: Producción y consumo responsable<br />ODS 15: Vida de ecosistemas terrestres</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803571915-2dqzauhcj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Justificación</strong></p>\n<p style=\"text-align: justify;\">Esta situación de aprendizaje tiene como finalidad desarrollar la competencia digital del alumnado mediante la creación de contenidos digitales, a la vez que se fomenta la conciencia medioambiental.</p>\n<p style=\"text-align: justify;\">El alumnado analizará su entorno cercano y propondrá mejoras reales, comunicándolas en lengua inglesa de forma sencilla, adaptada a su nivel.</p>\n<p style=\"text-align: justify;\">Se promueve el conocimiento y cuidado del entorno rural, favoreciendo la implicación activa del alumnado en la mejora de su comunidad.</p>\n<p><strong>Relación con los ODS:</strong></p>\n<p>ODS 13: Acción por el clima<br />ODS 12: Producción y consumo responsable<br />ODS 15: Vida de ecosistemas terrestres</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgh-8eavn3anr</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgh-8eavn3anr</odePageId>
+      <odeBlockId>block-1777803721398-bghxiizcq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgh-8eavn3anr</odePageId>
+          <odeBlockId>block-1777803721398-bghxiizcq</odeBlockId>
+          <odeIdeviceId>idevice-1777803721396-w24fmxtvj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Competencias clave (descriptores operativos del perfil de salida)<br /></strong></p>
+<p><span style="text-decoration: underline;">Competencia en comunicación lingüística (CCL)</span></p>
+<p>Comprende y produce mensajes sencillos en lengua inglesa en contextos cotidianos.<br />Participa en intercambios comunicativos básicos utilizando estructuras simples.<br /></p>
+<p><span style="text-decoration: underline;">Competencia digital (CD)</span></p>
+<p>Utiliza herramientas digitales de forma guiada para buscar información y crear contenidos.<br />Hace un uso responsable y seguro de la tecnología.</p>
+<p><span style="text-decoration: underline;">Competencia personal, social y de aprender a aprender (CPSAA)</span></p>
+<p>Participa activamente en tareas grupales, mostrando actitudes de respeto y cooperación.<br />Desarrolla estrategias básicas para organizar su aprendizaje.<br /></p>
+<p><span style="text-decoration: underline;">Competencia ciudadana (CC)</span></p>
+<p>Muestra actitudes responsables hacia el medio ambiente en su entorno cercano.<br />Participa en propuestas de mejora de su entorno.</p>
+<p><strong>Competencias específicas</strong><br />- Comprender el sentido global de textos orales y escritos sencillos en lengua inglesa relacionados con el entorno cercano.<br />- Producir mensajes orales breves y comprensibles con apoyo.<br />- Participar en interacciones comunicativas básicas.<br />-Utilizar herramientas digitales de forma guiada para crear contenidos.<br /> <br /><strong>Saberes básicos</strong><br />-Léxico básico relacionado con el medio ambiente y la sostenibilidad.<br />-Estructuras comunicativas simples en lengua inglesa (descripción, expresión de ideas y propuestas).<br />-Estrategias básicas de comprensión y producción oral.<br />-Uso responsable y guiado de herramientas digitales para la creación de contenidos.<br /></p>
+<p><strong>Criterios de evaluación</strong><br />-Comprende el sentido global de mensajes orales y escritos sencillos en lengua inglesa.<br />-Produce mensajes orales breves y comprensibles con apoyo.<br />-Participa en interacciones comunicativas básicas en situaciones guiadas.<br />-Elabora producciones digitales sencillas utilizando herramientas tecnológicas.<br />-Selecciona información relevante sobre sostenibilidad.<br />-Colabora activamente en tareas grupales mostrando actitudes de respeto.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803721396-w24fmxtvj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Competencias clave (descriptores operativos del perfil de salida)<br /></strong></p>\n<p><span style=\"text-decoration: underline;\">Competencia en comunicación lingüística (CCL)</span></p>\n<p>Comprende y produce mensajes sencillos en lengua inglesa en contextos cotidianos.<br />Participa en intercambios comunicativos básicos utilizando estructuras simples.<br /></p>\n<p><span style=\"text-decoration: underline;\">Competencia digital (CD)</span></p>\n<p>Utiliza herramientas digitales de forma guiada para buscar información y crear contenidos.<br />Hace un uso responsable y seguro de la tecnología.</p>\n<p><span style=\"text-decoration: underline;\">Competencia personal, social y de aprender a aprender (CPSAA)</span></p>\n<p>Participa activamente en tareas grupales, mostrando actitudes de respeto y cooperación.<br />Desarrolla estrategias básicas para organizar su aprendizaje.<br /></p>\n<p><span style=\"text-decoration: underline;\">Competencia ciudadana (CC)</span></p>\n<p>Muestra actitudes responsables hacia el medio ambiente en su entorno cercano.<br />Participa en propuestas de mejora de su entorno.</p>\n<p><strong>Competencias específicas</strong><br />- Comprender el sentido global de textos orales y escritos sencillos en lengua inglesa relacionados con el entorno cercano.<br />- Producir mensajes orales breves y comprensibles con apoyo.<br />- Participar en interacciones comunicativas básicas.<br />-Utilizar herramientas digitales de forma guiada para crear contenidos.<br /> <br /><strong>Saberes básicos</strong><br />-Léxico básico relacionado con el medio ambiente y la sostenibilidad.<br />-Estructuras comunicativas simples en lengua inglesa (descripción, expresión de ideas y propuestas).<br />-Estrategias básicas de comprensión y producción oral.<br />-Uso responsable y guiado de herramientas digitales para la creación de contenidos.<br /></p>\n<p><strong>Criterios de evaluación</strong><br />-Comprende el sentido global de mensajes orales y escritos sencillos en lengua inglesa.<br />-Produce mensajes orales breves y comprensibles con apoyo.<br />-Participa en interacciones comunicativas básicas en situaciones guiadas.<br />-Elabora producciones digitales sencillas utilizando herramientas tecnológicas.<br />-Selecciona información relevante sobre sostenibilidad.<br />-Colabora activamente en tareas grupales mostrando actitudes de respeto.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgi-1wjmm32do</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgi-1wjmm32do</odePageId>
+      <odeBlockId>block-1777803773284-6xf2p5qp7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgi-1wjmm32do</odePageId>
+          <odeBlockId>block-1777803773284-6xf2p5qp7</odeBlockId>
+          <odeIdeviceId>idevice-1777803773282-3nwn0gawu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se empleará como metodología principal el <strong>Aprendizaje Basado en Proyectos (ABP)</strong>, en el que el alumnado investiga, crea y presenta un producto final relacionado con la sostenibilidad del entorno escolar.</p>
+<p>Asimismo, se incorpora el <strong>aprendizaje cooperativo</strong>, organizando al alumnado en pequeños grupos con roles definidos, favoreciendo la participación activa y la responsabilidad compartida.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803773282-3nwn0gawu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se empleará como metodología principal el <strong>Aprendizaje Basado en Proyectos (ABP)</strong>, en el que el alumnado investiga, crea y presenta un producto final relacionado con la sostenibilidad del entorno escolar.</p>\n<p>Asimismo, se incorpora el <strong>aprendizaje cooperativo</strong>, organizando al alumnado en pequeños grupos con roles definidos, favoreciendo la participación activa y la responsabilidad compartida.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgj-c0lygcwxj</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Secuenciación didáctica</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Secuenciación didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgj-c0lygcwxj</odePageId>
+      <odeBlockId>block-1777803915395-qzbgq72jn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgj-c0lygcwxj</odePageId>
+          <odeBlockId>block-1777803915395-qzbgq72jn</odeBlockId>
+          <odeIdeviceId>idevice-1777803915394-dgilbrgn1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Recursos</strong><br />Ordenadores <br />Conexión a internet<br />Cuaderno<br /><br /> <br /><strong>Sesiones</strong><br />Sesión 1: Introducción al tema mediante lluvia de ideas.<br />Sesión 2: Búsqueda guiada de información.<br />Sesión 3: Diseño de la infografía.<br />Sesión 4: Creación digital de la infografía.<br />Sesión 5: Guion y grabación del vídeo.<br />Sesión 6: Presentación de trabajos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803915394-dgilbrgn1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Recursos</strong><br />Ordenadores <br />Conexión a internet<br />Cuaderno<br /><br /> <br /><strong>Sesiones</strong><br />Sesión 1: Introducción al tema mediante lluvia de ideas.<br />Sesión 2: Búsqueda guiada de información.<br />Sesión 3: Diseño de la infografía.<br />Sesión 4: Creación digital de la infografía.<br />Sesión 5: Guion y grabación del vídeo.<br />Sesión 6: Presentación de trabajos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgj-q83l4kiul</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgj-q83l4kiul</odePageId>
+      <odeBlockId>block-1777803959356-mjmwawoxx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgj-q83l4kiul</odePageId>
+          <odeBlockId>block-1777803959356-mjmwawoxx</odeBlockId>
+          <odeIdeviceId>idevice-1777803959354-bj5zfsm7b</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Técnicas</strong><br />-Observación sistemática<br />-Producciones del alumnado<br />-Autoevaluación<br /> <br /><strong>Actividades de evaluación</strong><br />-Infografía<br />-Vídeo<br />-Presentación oral<br /> <br /><strong>Instrumentos</strong><br />-Rúbrica<br />-Lista de cotejo<br />-Portfolio</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803959354-bj5zfsm7b","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Técnicas</strong><br />-Observación sistemática<br />-Producciones del alumnado<br />-Autoevaluación<br /> <br /><strong>Actividades de evaluación</strong><br />-Infografía<br />-Vídeo<br />-Presentación oral<br /> <br /><strong>Instrumentos</strong><br />-Rúbrica<br />-Lista de cotejo<br />-Portfolio</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgk-v99tqp6rf</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Vinculación con el centro</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con el centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con el centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgk-v99tqp6rf</odePageId>
+      <odeBlockId>block-1777803998405-aut65eeff</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgk-v99tqp6rf</odePageId>
+          <odeBlockId>block-1777803998405-aut65eeff</odeBlockId>
+          <odeIdeviceId>idevice-1777803998404-fqpo4t8qz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>PLEI:</strong> desarrollo de la comprensión y producción de información.<br /><strong>PAD:</strong> atención a la diversidad mediante estrategias inclusivas.<br /><strong>Plan Digital:</strong> uso responsable de herramientas digitales.<br /><strong>Educación ambiental:</strong> mejora del entorno cercano.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777803998404-fqpo4t8qz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>PLEI:</strong> desarrollo de la comprensión y producción de información.<br /><strong>PAD:</strong> atención a la diversidad mediante estrategias inclusivas.<br /><strong>Plan Digital:</strong> uso responsable de herramientas digitales.<br /><strong>Educación ambiental:</strong> mejora del entorno cercano.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgl-8e4h96mtt</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Actividades complementarias</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgl-8e4h96mtt</odePageId>
+      <odeBlockId>block-1777804037160-bxg3cmsl4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgl-8e4h96mtt</odePageId>
+          <odeBlockId>block-1777804037160-bxg3cmsl4</odeBlockId>
+          <odeIdeviceId>idevice-1777804037159-vcmb730uq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Observación del entorno escolar.<br /></li>
+<li>Exposición de trabajos.</li>
+<li>Campaña de sensibilización.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777804037159-vcmb730uq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Observación del entorno escolar.<br /></li>\n<li>Exposición de trabajos.</li>\n<li>Campaña de sensibilización.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moqwpsgl-asikimh6t</odePageId>
+  <odeParentPageId>page-moqwpsep-huy30f2px</odeParentPageId>
+  <pageName>Licencia</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moqwpsgl-asikimh6t</odePageId>
+      <odeBlockId>block-1777804626448-usvnb05ey</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgl-asikimh6t</odePageId>
+          <odeBlockId>block-1777804626448-usvnb05ey</odeBlockId>
+          <odeIdeviceId>idevice-1777804626447-cqw3qbf4l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría:</strong> Yolanda Suárez Gurruchaga.</p>
+<p>Este recurso se comparte bajo licencia:<br />Creative Commons Reconocimiento - Compartir Igual 4.0 (CC BY-SA 4.0)</p>
+<p>Se permite su uso, adaptación y difusión siempre que se reconozca la autoría y se comparta bajo la misma licencia.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777804626447-cqw3qbf4l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría:</strong> Yolanda Suárez Gurruchaga.</p>\n<p>Este recurso se comparte bajo licencia:<br />Creative Commons Reconocimiento - Compartir Igual 4.0 (CC BY-SA 4.0)</p>\n<p>Se permite su uso, adaptación y difusión siempre que se reconozca la autoría y se comparta bajo la misma licencia.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moqwpsgl-asikimh6t</odePageId>
+      <odeBlockId>block-1777881625958-03hdjo7oy</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moqwpsgl-asikimh6t</odePageId>
+          <odeBlockId>block-1777881625958-03hdjo7oy</odeBlockId>
+          <odeIdeviceId>idevice-1777881625956-iev0ytf2a</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Our sustainable school</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
